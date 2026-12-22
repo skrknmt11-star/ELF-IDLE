@@ -95,7 +95,7 @@ body {
 
 	<script>
 (()=>{
- const files={"index.pck": [["pck-f55983a56374.bin", "pck-cfe2941bd4dc.bin", "pck-33b2a5df0cd5.bin"], 56196208], "index.wasm": [["wasm-a8767fcc27ac.bin"], 39514754]}, get=window.fetch.bind(window);
+ const files={"index.pck": [["pck-ceb7544b2c59.bin", "pck-b0f5cf1b903c.bin", "pck-06d31ba51802.bin", "pck-1238bdf3b833.bin"], 58089472], "index.wasm": [["wasm-a8767fcc27ac.bin"], 39514754]}, get=window.fetch.bind(window);
  window.fetch=async(url,opts)=>{
   if(typeof url!=='string')return get(url,opts);
   const addr=new URL(url,location.href), name=addr.pathname.split('/').pop();
@@ -137,7 +137,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":56196208,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":58089472,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
